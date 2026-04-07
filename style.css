@@ -1,0 +1,1023 @@
+/* 全局样式设置 （用于所有页面的基础样式设置）*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* 文字排版 */
+h1, h2, h3, h4, h5, h6 {
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+/* 卡片样式 */
+.card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    margin-bottom: 20px;
+    color: #333;
+    border-bottom: 2px solid #4CAF50;
+    padding-bottom: 10px;
+}
+
+/* 表单 （有输入框，标签，表单组）（可以用在登录、注册、请假申请等表单页面）*/
+.form-box {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #4CAF50;
+    box-shadow: 0 0 5px rgba(76,175,80,0.2);
+}
+
+.form-text {
+    font-size: 0.875rem;
+    color: #6c757d;
+    margin-top: 0.25rem;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.form-input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #4CAF50;
+    box-shadow: 0 0 5px rgba(76,175,80,0.2);
+}
+
+/* 按钮 （有主要按钮，次要按钮和危险按钮）（可以用在提交，确认和取消）*/
+.btn {
+    display: inline-block;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.btn-primary {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #45a049;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    color: white;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+}
+
+.btn-info {
+    background-color: #17a2b8;
+    color: white;
+}
+
+.btn-info:hover {
+    background-color: #138496;
+}
+
+.btn-sm {
+    padding: 5px 10px;
+    font-size: 0.875rem;
+}
+
+.btn-success {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+    color: #fff;
+}
+
+/* 提示框 （可以用在系统消息提示例如成功和失败之类的）*/
+.alert {
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.alert-error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* 表格样式 （有表头，单元格和悬停效果，应该可以用在请假记录列表和用户列表）*/
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1rem;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table th,
+.table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.table th {
+    background-color: #f8f9fa;
+    font-weight: bold;
+    white-space: nowrap;
+    color: #333;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+.table tr:hover {
+    background-color: #f5f5f5;
+}
+
+.table tr:last-child td {
+    border-bottom: none;
+}
+
+/* 表格操作按钮 （可以用在编辑或者删除之类的按钮，例如在显示所有application的时候可以有个detail按钮或者admin edit和删除的按钮） */
+.table .actions {
+    white-space: nowrap;
+    text-align: right;
+}
+
+.table .actions .btn {
+    margin-left: 5px;
+}
+
+/* 角色标签 */
+.role-badge {
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.9em;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.role-admin {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.role-manager {
+    background-color: #ffc107;
+    color: #000;
+}
+
+.role-staff {
+    background-color: #17a2b8;
+    color: #fff;
+}
+
+/* 状态标签 （可以用来显示请假的状态信息，这里是有待处理，已批准，已拒绝这三个状态）*/
+.status-badge {
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.9em;
+}
+
+.status-pending {
+    background-color: #ffc107;
+    color: #000;
+}
+
+.status-approved {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.status-rejected {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+/* 模态框 （可以用在弹出窗口，比如查看leave的详情和确认操作之类的） */
+.modal {
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.4);
+}
+
+.modal-content {
+    position: relative;
+    background-color: #fff;
+    margin: 5% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    max-height: 80vh;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+#applicationDetails {
+    flex: 1;
+    overflow-y: auto;
+}
+
+.modal-wider {
+    width: 80%;
+    max-width: 900px;
+}
+
+.close {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    color: #aaa;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+    color: #000;
+    text-decoration: none;
+}
+
+.detail-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.detail-section {
+    margin-bottom: 20px;
+}
+
+.detail-section h5 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 10px;
+}
+
+.detail-item {
+    margin-bottom: 10px;
+}
+
+.detail-item label {
+    display: block;
+    font-weight: bold;
+    color: #666;
+    font-size: 0.9em;
+    margin-bottom: 3px;
+}
+
+.reason-box {
+    background-color: #f9f9f9;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    padding: 15px;
+    white-space: pre-wrap;
+    max-height: 150px;
+    overflow-y: auto;
+    margin-bottom: 15px;
+    line-height: 1.5;
+    word-break: break-word;
+}
+
+.detail-actions {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+    text-align: right;
+}
+
+.detail-actions button {
+    margin-left: 10px;
+}
+
+@media (max-width: 768px) {
+    .modal-wider {
+        width: 95%;
+        margin: 2% auto;
+        max-height: 90vh;
+        padding: 15px;
+    }
+    .detail-grid {
+        grid-template-columns: 1fr;
+    }
+    .application-detail {
+        max-height: none;
+        overflow-y: visible;
+    }
+    .reason-box {
+        max-height: 120px;
+    }
+    .detail-actions {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .detail-actions form {
+        margin-bottom: 10px;
+    }
+    .detail-actions button {
+        width: 100%;
+        margin-left: 0;
+    }
+}
+
+#detailsModal {
+    display: none;
+}
+
+/* 文本样式 */
+.text-muted {
+    color: #6c757d;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* 统计网格 */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.stat-item {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    border-left: 4px solid #4CAF50;
+}
+
+.stat-item h4 {
+    font-size: 2rem;
+    color: #4CAF50;
+    margin-bottom: 5px;
+}
+
+.stat-item p {
+    color: #6c757d;
+    margin: 0;
+}
+
+/* Dashboard links */
+.dashboard-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.dashboard-links .btn {
+    text-align: center;
+    padding: 15px;
+    transition: all 0.3s ease;
+}
+
+.dashboard-links .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Filter grid */
+.filter-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    align-items: end;
+}
+
+/* Sort arrows */
+.sort-arrow {
+    font-weight: bold;
+    color: #4CAF50;
+}
+
+/* Reason text */
+.reason-text {
+    max-width: 200px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Application detail */
+.application-detail {
+    line-height: 1.6;
+}
+
+.application-detail h4 {
+    color: #4CAF50;
+    margin-bottom: 15px;
+}
+
+.application-detail p {
+    margin-bottom: 10px;
+}
+
+.application-detail strong {
+    color: #333;
+}
+
+/* 申请卡片 （可以用在pending leave application中用卡片显示所有的pending application）*/
+.application-card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.application-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.application-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.application-type {
+    background-color: #e9ecef;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.9em;
+}
+
+.application-details {
+    margin-bottom: 15px;
+}
+
+.application-actions {
+    display: flex;
+    gap: 10px;
+}
+
+/* 个人资料 （可以用在用户资料页面，比如在查看/编辑个人信息的时候）*/
+.profile-section {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.profile-info {
+    margin-bottom: 20px;
+}
+
+.profile-form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* 工具类 （可以用在快速应用常用样式，比如在页面中居中显示，或者在页面中添加一些按钮）*/
+.mt-20 {
+    margin-top: 20px;
+}
+
+.mb-20 {
+    margin-bottom: 20px;
+}
+
+.inline-form {
+    display: inline;
+}
+
+/* 通知 （可以用在操作反馈和系统消息，比如在提交申请后显示成功或者失败的消息，或者在管理员审核后显示审核结果）*/
+.notification-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+.notification {
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    animation: slideIn 0.3s ease-out;
+}
+
+.notification-info {
+    background-color: #17a2b8;
+    color: white;
+}
+
+.notification-success {
+    background-color: #28a745;
+    color: white;
+}
+
+.notification-error {
+    background-color: #dc3545;
+    color: white;
+}
+
+.notification-warning {
+    background-color: #ffc107;
+    color: black;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* 加载动画样式 （可以用在表单提交获知数据加载之类的时候显示加载动画）*/
+.loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid #3498db;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* 表单验证样式 （可以用在表单输入验证）*/
+.form-input.error {
+    border-color: #dc3545;
+}
+
+.error-message {
+    color: #dc3545;
+    font-size: 0.9em;
+    margin-top: 5px;
+}
+
+/* navigation bar */
+.navbar {
+    background-color: #333;
+    color: white;
+    position: relative;
+}
+
+.nav-home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-home a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 25px;
+    line-height: 1.2;
+}
+
+.menu {
+    display: none;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.menu span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    margin: 5px 0;
+    transition: all 0.3s ease;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 0.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    margin: 0 0.5rem;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #4CAF50;
+    border-bottom: 2px solid #4CAF50;
+    background-color: transparent;
+}
+
+.nav-right {
+    margin-left: auto;
+}
+
+/* Login */
+.login-container {
+    min-height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    width: 100%;
+}
+
+.login-container .form-box {
+    width: 100%;
+    max-width: 400px;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.page-title {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* Footer */
+.footer {
+    color: #666;
+    padding: 20px 0;
+    text-align: center;
+    margin-top: auto;
+    width: 100%;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.main-content {
+    min-height: calc(100vh - 120px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.welcome-message {
+    text-align: center;
+    padding: 20px 20px;
+    margin-bottom: 10px;
+    width: 100%;
+    max-width: 800px;
+}
+
+.welcome-message h1 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.welcome-message p {
+    color: #666;
+    font-size: 1.1em;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+
+    .table-responsive {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .table th,
+    .table td {
+        padding: 8px;
+        font-size: 0.9em;
+    }
+
+    .table .actions {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .table .actions .btn {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .form-box {
+        padding: 15px;
+    }
+
+    .btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .application-card {
+        padding: 15px;
+    }
+
+    .application-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .application-actions {
+        flex-direction: column;
+    }
+
+    .application-actions .btn {
+        width: 100%;
+    }
+
+    .dashboard-links {
+        grid-template-columns: 1fr;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: #333;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+    
+    .nav-right {
+        margin-left: 0;
+        margin-top: 1rem;
+        width: 100%;
+    }
+    
+    .nav-links a {
+        margin: 0.25rem 0;
+        width: 100%;
+        padding: 0.75rem 1rem;
+    }
+
+    .menu.active span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+    }
+
+    .menu.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -6px);
+    }
+}
+
+/* 新增：专用于 admin_dashboard.php 上半部分的统计卡片布局 */
+.admin-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.stats-grid + .card,
+.staff-stats-grid + .card,
+.manager-stats-grid + .card {
+    margin-top: 32px;
+}
+
+/* 只针对all_applications页面表格的ID和Employee列设置宽度，避免排序时宽度跳变 */
+.table th:nth-child(1),
+.table td:nth-child(1) {
+    width: 60px;
+    min-width: 60px;
+    max-width: 80px;
+}
+
+.table th:nth-child(2),
+.table td:nth-child(2) {
+    padding-left: 55px;
+    min-width: 180px;
+    max-width: 240px;
+    word-break: break-all;
+}
+
+/* 让Search and Filter区域的Filter和Clear按钮宽度一致 */
+.card .form-group .btn,
+.card .form-group a.btn {
+    min-width: 100px;
+    text-align: center;
+    height: 40px;
+    line-height: 40px;
+    padding: 0 16px;
+    box-sizing: border-box;
+    display: inline-block;
+}
+
+.card .form-group .btn {
+    line-height: normal;
+}
+
+/* Staff Dashboard统计卡片布局 */
+.staff-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Application Guidelines列表样式 */
+.card ul {
+    padding-left: 40px;
+    margin: 0;
+}
+
+/* Manager Dashboard统计卡片布局 */
+.manager-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.modal-divider {
+    border: none;
+    border-top: 2.5px solid #bdbdbd;
+    margin: 18px 0 18px 0;
+}
+
+.nav-right a:last-child:hover, .nav-right a:last-child.active {
+    color: #dc3545;
+    border-bottom: 2px solid #dc3545;
+    background-color: transparent;
+}
+
+.card form hr {
+    margin: 32px 0 24px 0;
+    border: none;
+    border-top: 1.5px solid #4CAF50;
+}
+
+#detailsModal {
+    display: none;
+}
+
+#editModal {
+    display: none;
+}
+
+.input-disabled {
+    background-color: #f5f5f5;
+    cursor: not-allowed;
+}
